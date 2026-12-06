@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Wenn Sie diesen Katalog verwenden, zitieren Sie ihn bitte wie folgt."
+title: "SIMPLORIS AI-Security-Prüfkatalog"
+type: dataset
+version: "1.0"
+date-released: "2026-12-07"
+license: CC-BY-4.0
+url: "https://simploris.de"
+authors:
+  - family-names: "Schläger"
+    given-names: "Thomas"
+    affiliation: "SIMPLORIS"
+keywords:
+  - "AI Security"
+  - "KI-Sicherheit"
+  - "Audit"
+  - "Prüfkatalog"
+  - "LLM"
