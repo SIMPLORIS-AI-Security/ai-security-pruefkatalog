@@ -29,7 +29,22 @@ Zu **jedem Kontrollziel** gibt es eine verständliche Erläuterung („Worum geh
 - **Technik** – Wie ist es technisch umgesetzt?
 - **Wirksamkeit** – Woran erkennen Sie, dass es tatsächlich funktioniert?
 
-Zusätzlich verweist jedes Kontrollziel auf die adressierten **MITRE-ATLAS-Techniken** (Spalte U) und **OWASP-Top-10-Risiken für LLM-Anwendungen 2025** (Spalte V); das Blatt „Referenzen“ erläutert die IDs.
+Zusätzlich verweist jedes Kontrollziel auf
+
+- die adressierten **MITRE-ATLAS-Techniken** (Spalte U),
+- die **OWASP-Top-10-Risiken für LLM-Anwendungen 2025** (Spalte V),
+- die thematisch passenden Kriterien des **BSI A5 Trustworthiness-Basismoduls** (Spalte W) und
+- die Referenzsteuerungen aus **ISO/IEC 42001 Anhang A** (Spalte X).
+
+Das Blatt „Referenzen“ erläutert die IDs. IDs in Klammern, z. B. `(VAV.1.1)`, kennzeichnen einen **nur übergreifenden Bezug**: Das Regelwerk fordert das Thema nicht konkret, ein Nachweis ließe sich dort aber einordnen. Ein „–“ bedeutet: kein Bezug.
+
+| | BSI A5 | ISO/IEC 42001 |
+|---|---|---|
+| direkter Bezug | 39 | 21 |
+| nur übergreifender Bezug | 32 | 21 |
+| kein Bezug | 2 | 31 |
+
+Anders gesagt: Die Regelwerke legen fest, *dass* KI-Sicherheit geregelt sein muss – dieser Katalog beschreibt, *was* konkret geprüft wird.
 
 Die Bewertung erfolgt je Kontrollziel mit *erfüllt*, *teilweise erfüllt*, *nicht erfüllt*, *nicht prüfbar* oder *nicht anwendbar*.
 
@@ -82,7 +97,7 @@ Der Katalog ist eine eigenständige Arbeit. Er orientiert sich inhaltlich an ane
 - OWASP Top 10 für LLM-Anwendungen
 - MITRE ATLAS
 
-Die Zuordnungen zu MITRE ATLAS und OWASP stehen direkt im Katalog. Er gibt deren Texte nicht wieder und ersetzt sie nicht.
+Die Zuordnungen zu allen vier Grundlagen stehen direkt im Katalog. Er gibt deren Texte nicht wieder und ersetzt sie nicht.
 
 ## Lizenz
 
@@ -100,7 +115,7 @@ Der Katalog wird ohne Gewähr bereitgestellt. Er ist eine Arbeitshilfe und erset
 
 ## Feedback und Beiträge
 
-Fehler gefunden, Kontrollziel vermisst, Formulierung unklar? Gern als [Issue](../../issues) oder per E-Mail an [info@simploris.de](mailto:info@simploris.de).
+Fehler gefunden, Kontrollziel vermisst, Formulierung unklar? Gern als [Issue](https://github.com/SIMPLORIS-AI-Security/ai-security-pruefkatalog/issues) oder per E-Mail an [info@simploris.de](mailto:info@simploris.de).
 
 ## Unterstützung bei der Anwendung
 
