@@ -5,7 +5,7 @@
 [![Lizenz: CC BY 4.0](https://img.shields.io/badge/Lizenz-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/deed.de)
 ![Version](https://img.shields.io/badge/Version-1.0-38bdf8.svg)
 
-Herausgegeben von [SIMPLORIS](https://simploris.de) · Thomas Schläger
+Herausgegeben von [SIMPLORIS](https://simploris.de)
 
 ---
 
@@ -105,7 +105,7 @@ Dieser Katalog steht unter der Lizenz **[Creative Commons Namensnennung 4.0 Inte
 
 Sie dürfen ihn kostenlos nutzen, weitergeben und anpassen – auch kommerziell, etwa für eigene Audits oder Beratungsleistungen. Bedingung ist eine Namensnennung, zum Beispiel:
 
-> „SIMPLORIS AI-Security-Prüfkatalog“ v1.0 von Thomas Schläger ([simploris.de](https://simploris.de)), lizenziert unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)
+> „SIMPLORIS AI-Security-Prüfkatalog“ v1.0 von Thomas Schläger, Konstantin Königshofen und Mohammad Qanah, herausgegeben von SIMPLORIS (simploris.de), lizenziert unter CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.de)
 
 Bitte geben Sie an, ob Sie Änderungen vorgenommen haben. Bearbeitete Fassungen dürfen nicht den Eindruck erwecken, von SIMPLORIS zu stammen oder von SIMPLORIS geprüft worden zu sein.
 
