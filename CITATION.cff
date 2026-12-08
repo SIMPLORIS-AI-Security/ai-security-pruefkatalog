@@ -1,18 +1,26 @@
 cff-version: 1.2.0
 message: "Wenn Sie diesen Katalog verwenden, zitieren Sie ihn bitte wie folgt."
 title: "SIMPLORIS AI-Security-Prüfkatalog"
+abstract: "Sicherheitsaudit für KI-Anwendungen: 73 Kontrollziele in 18 Schutzdomänen, abgeleitet aus MITRE ATLAS, mit Prüffragen zu Governance, Technik und Wirksamkeit sowie Zuordnung zu OWASP Top 10 für LLM-Anwendungen, BSI A5 (Entwurf v0.9) und ISO/IEC 42001."
 type: dataset
-version: "1.0"
-date-released: "2026-12-07"
+version: "1.0.1"
+date-released: "2026-12-08"
 license: CC-BY-4.0
-url: "https://simploris.de"
+url: "https://simploris.de/downloads.html"
+repository-code: "https://github.com/SIMPLORIS-AI-Security/ai-security-pruefkatalog"
 authors:
   - family-names: "Schläger"
     given-names: "Thomas"
     affiliation: "SIMPLORIS"
+  - family-names: "Königshofen"
+    given-names: "Konstantin"
+  - family-names: "Qanah"
+    given-names: "Mohammad"
 keywords:
   - "AI Security"
   - "KI-Sicherheit"
   - "Audit"
   - "Prüfkatalog"
   - "LLM"
+  - "MITRE ATLAS"
+  - "ISO 42001"
