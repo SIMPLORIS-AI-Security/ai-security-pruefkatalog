@@ -27,6 +27,7 @@ Die Versionsnummern folgen dem Schema MAJOR.MINOR:
 ### Hinzugefügt
 
 - KZ-06.01.04: Bewertung von Verarbeitungsort, anwendbarem Recht und Datenverwendung externer KI-Dienste; Festlegung zulässiger Datenkategorien und technische Durchsetzung (z. B. Regionsbindung, Freigabelisten für ausgehenden Verkehr)
+- Abgrenzung im Blatt „Titel und Hinweise“ (Abschnitt 5) und in der README: Der Katalog prüft Informationssicherheit, nicht die rechtliche Zulässigkeit der Verarbeitung (z. B. Rechtsgrundlagen nach DSGVO, Einstufung nach KI-Verordnung)
 
 ### Geändert
 
@@ -35,6 +36,7 @@ Die Versionsnummern folgen dem Schema MAJOR.MINOR:
 - KZ-17.01.01: Verarbeitungsort bzw. Hosting-Region als Pflichtangabe im KI-Inventar
 - SD-06: Beschreibung um externe KI-Dienste erweitert
 - Anzahl der Kontrollziele: 74 (bisher 73)
+- Versionsangaben in Fußzeilen und im Blatt „Lizenz und Version“ auf 2.0 aktualisiert
 
 ### Hinweis
 

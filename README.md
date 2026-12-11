@@ -99,6 +99,14 @@ Der Katalog ist eine eigenständige Arbeit. Er orientiert sich inhaltlich an ane
 
 Die Zuordnungen zu allen vier Grundlagen stehen direkt im Katalog. Er gibt deren Texte nicht wieder und ersetzt sie nicht.
 
+## Abgrenzung
+
+Der Katalog prüft die **Informationssicherheit** von KI-Anwendungen: ob Maßnahmen gegen KI-spezifische Angriffe und Risiken geregelt, technisch umgesetzt und wirksam sind.
+
+**Nicht geprüft** wird die rechtliche Zulässigkeit der Verarbeitung – insbesondere nicht, ob eine Rechtsgrundlage für die Verarbeitung personenbezogener Daten besteht (z. B. Art. 6 und 9 DSGVO oder bereichsspezifische Vorschriften wie das Sozialgesetzbuch), ob eine Datenschutz-Folgenabschätzung erforderlich ist oder wie ein KI-System nach der KI-Verordnung einzustufen ist. Wo Kontrollziele Datenschutzunterlagen oder Angaben nach der KI-Verordnung nennen, dienen diese als Nachweis für Sicherheitsmaßnahmen; ob sie rechtlich ausreichen, bewertet der Katalog nicht.
+
+Klären Sie die rechtliche Zulässigkeit daher vorab oder parallel mit Ihrem Datenschutzbeauftragten bzw. Ihrer Rechtsabteilung.
+
 ## Lizenz
 
 Dieser Katalog steht unter der Lizenz **[Creative Commons Namensnennung 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de)**.
