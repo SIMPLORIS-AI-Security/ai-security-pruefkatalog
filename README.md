@@ -3,7 +3,7 @@
 **Ein frei nutzbarer Prüfkatalog für die Sicherheit von KI-Anwendungen – konkret, prüfbar und praxisnah.**
 
 [![Lizenz: CC BY 4.0](https://img.shields.io/badge/Lizenz-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/deed.de)
-![Version](https://img.shields.io/badge/Version-1.0-38bdf8.svg)
+![Version](https://img.shields.io/badge/Version-2.0-38bdf8.svg)
 
 Herausgegeben von [SIMPLORIS](https://simploris.de)
 
@@ -21,7 +21,7 @@ Dieser Katalog setzt eine Ebene tiefer an: Er beschreibt **was konkret geprüft 
 |---|---|---|
 | Schutzdomänen | 18 | SD-08 Eingabe- und Prompt-Sicherheit |
 | Kontrollfunktionen | 35 | KF-02.01 Berechtigungen steuern |
-| Kontrollziele | 73 | KZ-02.01.02 Berechtigungen für KI-Dienste und verbundene Werkzeuge nach Least Privilege |
+| Kontrollziele | 74 | KZ-02.01.02 Berechtigungen für KI-Dienste und verbundene Werkzeuge nach Least Privilege |
 
 Zu **jedem Kontrollziel** gibt es eine verständliche Erläuterung („Worum geht es?“) und drei Prüffragen mit Beispielen für mögliche Nachweise:
 
@@ -40,7 +40,7 @@ Das Blatt „Referenzen“ erläutert die IDs. IDs in Klammern, z. B. `(VAV.1.1)
 
 | | BSI A5 | ISO/IEC 42001 |
 |---|---|---|
-| direkter Bezug | 39 | 21 |
+| direkter Bezug | 40 | 22 |
 | nur übergreifender Bezug | 32 | 21 |
 | kein Bezug | 2 | 31 |
 
@@ -73,7 +73,7 @@ Die Bewertung erfolgt je Kontrollziel mit *erfüllt*, *teilweise erfüllt*, *nic
 
 ## Nutzung
 
-1. [`SIMPLORIS_AI-Security-Pruefkatalog_v1.0.xlsx`](SIMPLORIS_AI-Security-Pruefkatalog_v1.0.xlsx) herunterladen.
+1. [`SIMPLORIS_AI-Security-Pruefkatalog_v2.0.xlsx`](SIMPLORIS_AI-Security-Pruefkatalog_v2.0.xlsx) herunterladen.
 2. Im Blatt **„Titel und Hinweise“** die Anleitung lesen.
 3. Im Blatt **„Kontrollziele“** die drei Fragen je Zeile beantworten (gelbe Spalten O–R).
 4. Spalten S und T (Bewertung, Feststellung) füllt die prüfende Person aus – bei einer Selbstbewertung Sie selbst.
@@ -105,7 +105,7 @@ Dieser Katalog steht unter der Lizenz **[Creative Commons Namensnennung 4.0 Inte
 
 Sie dürfen ihn kostenlos nutzen, weitergeben und anpassen – auch kommerziell, etwa für eigene Audits oder Beratungsleistungen. Bedingung ist eine Namensnennung, zum Beispiel:
 
-> „SIMPLORIS AI-Security-Prüfkatalog“ v1.0 von Thomas Schläger, Konstantin Königshofen und Mohammad Qanah, herausgegeben von SIMPLORIS (simploris.de), lizenziert unter CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.de)
+> „SIMPLORIS AI-Security-Prüfkatalog“ v2.0 von Thomas Schläger, Konstantin Königshofen und Mohammad Qanah, herausgegeben von SIMPLORIS (simploris.de), lizenziert unter CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.de)
 
 Bitte geben Sie an, ob Sie Änderungen vorgenommen haben. Bearbeitete Fassungen dürfen nicht den Eindruck erwecken, von SIMPLORIS zu stammen oder von SIMPLORIS geprüft worden zu sein.
 

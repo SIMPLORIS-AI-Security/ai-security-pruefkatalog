@@ -22,3 +22,20 @@ Die Versionsnummern folgen dem Schema MAJOR.MINOR:
 
 - Mohammad Qanah und Konstantin Königshofen als Co-Autoren hinzugefügt
 
+## [2.0] – Dezember 2026
+
+### Hinzugefügt
+
+- KZ-06.01.04: Bewertung von Verarbeitungsort, anwendbarem Recht und Datenverwendung externer KI-Dienste; Festlegung zulässiger Datenkategorien und technische Durchsetzung (z. B. Regionsbindung, Freigabelisten für ausgehenden Verkehr)
+
+### Geändert
+
+- KZ-05.04.01: Prüfung gesetzlicher und vertraglicher Meldepflichten bei KI-Vorfällen ergänzt (u. a. Art. 33/34 DSGVO, NIS-2/BSIG, Art. 73 KI-VO), einschließlich Einbindung des Datenschutzbeauftragten und Übung der Meldeentscheidung
+- KF-05.04: Beschreibung und Beispiele um Eskalation und Meldung erweitert
+- KZ-17.01.01: Verarbeitungsort bzw. Hosting-Region als Pflichtangabe im KI-Inventar
+- SD-06: Beschreibung um externe KI-Dienste erweitert
+- Anzahl der Kontrollziele: 74 (bisher 73)
+
+### Hinweis
+
+- Die Änderungen gehen auf Praxis-Feedback aus der Fachcommunity zurück.
