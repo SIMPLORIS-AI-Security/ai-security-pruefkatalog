@@ -40,4 +40,4 @@ Die Versionsnummern folgen dem Schema MAJOR.MINOR:
 
 ### Hinweis
 
-- Die Änderungen gehen auf Praxis-Feedback aus der Fachcommunity zurück.
+- Die Änderungen gehen auf Praxis-Feedback von Sigrun Schnurbusch-Grund zurück. Vielen Dank!
